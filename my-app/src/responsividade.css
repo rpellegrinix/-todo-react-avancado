@@ -1,0 +1,79 @@
+
+/* Telas até 768px (tablets e celulares grandes) */
+@media (max-width: 768px) {
+  .App {
+    width: 90%;
+    margin-top: 3rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+
+  .todo-form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.6rem;
+  }
+
+  .todo-form input {
+    font-size: 1.2rem;
+  }
+
+  .todo-form button {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1.2rem;
+  }
+
+  .todo-filters {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .todo-filters button {
+    width: 100%;
+  }
+
+  .todo-item {
+    width: 100%;
+    flex-direction: column;
+    padding: 1rem;
+    font-size: 1.3rem;
+  }
+
+  .todo-item button {
+    width: 100%;
+    margin: 0.3rem 0;
+  }
+
+  .button-concluir,
+  .button-remover {
+    margin: 0.3rem 0;
+  }
+}
+
+/* Telas muito pequenas (até 480px) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .header-box {
+    padding: 1.5rem;
+  }
+
+  .todo-form input {
+    font-size: 1rem;
+  }
+
+  .todo-form button {
+    font-size: 1rem;
+  }
+
+  .todo-item {
+    font-size: 1.1rem;
+  }
+}
